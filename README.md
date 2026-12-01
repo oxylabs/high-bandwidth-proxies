@@ -71,4 +71,4 @@ print(response.json())
 Have questions or need assistance? Don't hesitate to get in touch with us:
 
 - 📩 Email: support@oxylabs.io
-- 💬 Live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/)
+- 💬 Live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=high-bandwidth-proxies&groupid=877)
