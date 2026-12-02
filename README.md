@@ -1,5 +1,5 @@
 # High-Bandwidth Proxies for Video Download
-[![Oxylabs promo code](/assets/High-Bandwidth-Proxies-V2.png)](https://oxylabs.io/products/high-bandwidth-proxies?utm_source=github&utm_medium=referral&utm_content=high-bandwidth-proxies&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/144-high-bandwidth-proxies.png)](https://oxylabs.io/products/high-bandwidth-proxies?utm_source=github&utm_medium=referral&utm_content=high-bandwidth-proxies&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=high-bandwidth-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=high-bandwidth-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
